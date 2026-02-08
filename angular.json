@@ -11,7 +11,7 @@
       "schematics": {},
       "root": "",
       "sourceRoot": "src",
-      "prefix": "app",
+      "prefix": "wj",
       "architect": {
         "build": {
           "builder": "@angular/build:application",
