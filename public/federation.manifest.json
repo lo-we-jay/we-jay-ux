@@ -1,0 +1,4 @@
+{
+	"we-jay-dj": "http://localhost:4201/remoteEntry.json",
+	"we-jay-guest": "http://localhost:4202/remoteEntry.json"
+}

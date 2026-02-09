@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
-import { Home } from './pages/home/home';
-import { Login } from './pages/login/login';
+import { loadRemoteModule } from '@angular-architects/native-federation';
 
 export const routes: Routes = [
   {
@@ -14,7 +13,14 @@ export const routes: Routes = [
       import('./pages/login/login').then(m => m.Login),
 
   },
-
+  {
+    path: 'dj',
+    loadComponent: () => loadRemoteModule('we-jay-dj', './Component').then((m) => m.AppComponent),
+  },
+  {
+    path: 'guest',
+    loadComponent: () => loadRemoteModule('we-jay-guest', './Component').then((m) => m.AppComponent),
+  },
   // fallback
-  { path: '**', redirectTo: '' }
+  // { path: '**', redirectTo: '' }
 ];
